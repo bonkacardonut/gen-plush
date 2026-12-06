@@ -1,0 +1,997 @@
+{
+ "_doc": "Points (normalized 0-1 x,y in the source image) that should end up covered by a piece of the right color. Expected color is sampled from the image itself, so only the position matters. Add `\"optional\": true` for nice-to-haves. Edit freely: this is the ground truth the eval scores against.",
+ "easy/1e.jpg": [
+  {
+   "name": "head",
+   "at": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "name": "left ear",
+   "at": [
+    0.4,
+    0.3
+   ]
+  },
+  {
+   "name": "left eye",
+   "at": [
+    0.375,
+    0.672
+   ]
+  },
+  {
+   "name": "right eye",
+   "at": [
+    0.632,
+    0.688
+   ]
+  },
+  {
+   "name": "mouth",
+   "at": [
+    0.5,
+    0.758
+   ]
+  },
+  {
+   "name": "left cheek blush",
+   "at": [
+    0.31,
+    0.73
+   ],
+   "optional": true
+  }
+ ],
+ "easy/2e.jpg": [
+  {
+   "name": "star",
+   "at": [
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "easy/3e.jpg": [
+  {
+   "name": "petal",
+   "at": [
+    0.35,
+    0.4
+   ]
+  },
+  {
+   "name": "center",
+   "at": [
+    0.45,
+    0.5
+   ]
+  }
+ ],
+ "easy/4e.jpg": [
+  {
+   "name": "head",
+   "at": [
+    0.5,
+    0.75
+   ]
+  },
+  {
+   "name": "left eye",
+   "at": [
+    0.32,
+    0.37
+   ]
+  },
+  {
+   "name": "right eye",
+   "at": [
+    0.755,
+    0.39
+   ]
+  },
+  {
+   "name": "left cheek",
+   "at": [
+    0.28,
+    0.575
+   ]
+  },
+  {
+   "name": "right cheek",
+   "at": [
+    0.755,
+    0.6
+   ]
+  },
+  {
+   "name": "mouth",
+   "at": [
+    0.5,
+    0.613
+   ]
+  }
+ ],
+ "easy/5e.jpg": [
+  {
+   "name": "body",
+   "at": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "name": "beak",
+   "at": [
+    0.455,
+    0.365
+   ]
+  },
+  {
+   "name": "left eye",
+   "at": [
+    0.423,
+    0.323
+   ],
+   "optional": true
+  },
+  {
+   "name": "right eye",
+   "at": [
+    0.538,
+    0.317
+   ],
+   "optional": true
+  }
+ ],
+ "easy/6e.jpg": [
+  {
+   "name": "cake",
+   "at": [
+    0.3,
+    0.35
+   ]
+  },
+  {
+   "name": "spiral outer",
+   "at": [
+    0.285,
+    0.55
+   ]
+  },
+  {
+   "name": "spiral inner",
+   "at": [
+    0.47,
+    0.6
+   ]
+  }
+ ],
+ "medium/1m.jpg": [
+  {
+   "name": "hood",
+   "at": [
+    0.37,
+    0.45
+   ]
+  },
+  {
+   "name": "coat",
+   "at": [
+    0.42,
+    0.68
+   ]
+  },
+  {
+   "name": "face",
+   "at": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "name": "left ear",
+   "at": [
+    0.43,
+    0.27
+   ]
+  },
+  {
+   "name": "right ear",
+   "at": [
+    0.565,
+    0.27
+   ]
+  },
+  {
+   "name": "left eye",
+   "at": [
+    0.437,
+    0.51
+   ]
+  },
+  {
+   "name": "right eye",
+   "at": [
+    0.593,
+    0.495
+   ]
+  },
+  {
+   "name": "mouth",
+   "at": [
+    0.506,
+    0.545
+   ]
+  },
+  {
+   "name": "left hand",
+   "at": [
+    0.36,
+    0.665
+   ]
+  },
+  {
+   "name": "right hand",
+   "at": [
+    0.665,
+    0.625
+   ]
+  },
+  {
+   "name": "left foot",
+   "at": [
+    0.455,
+    0.78
+   ]
+  },
+  {
+   "name": "right foot",
+   "at": [
+    0.55,
+    0.785
+   ]
+  }
+ ],
+ "medium/2m.jpg": [
+  {
+   "name": "face",
+   "at": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "name": "left stripe",
+   "at": [
+    0.375,
+    0.39
+   ]
+  },
+  {
+   "name": "middle stripe",
+   "at": [
+    0.5,
+    0.38
+   ]
+  },
+  {
+   "name": "right stripe",
+   "at": [
+    0.63,
+    0.39
+   ]
+  },
+  {
+   "name": "left eye",
+   "at": [
+    0.312,
+    0.633
+   ]
+  },
+  {
+   "name": "right eye",
+   "at": [
+    0.69,
+    0.633
+   ]
+  },
+  {
+   "name": "mouth",
+   "at": [
+    0.503,
+    0.645
+   ]
+  }
+ ],
+ "medium/3m.jpg": [
+  {
+   "name": "head",
+   "at": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "name": "left inner ear",
+   "at": [
+    0.077,
+    0.33
+   ]
+  },
+  {
+   "name": "right inner ear",
+   "at": [
+    0.88,
+    0.29
+   ]
+  },
+  {
+   "name": "clover",
+   "at": [
+    0.535,
+    0.16
+   ]
+  },
+  {
+   "name": "muzzle",
+   "at": [
+    0.36,
+    0.73
+   ]
+  },
+  {
+   "name": "left eye",
+   "at": [
+    0.26,
+    0.67
+   ]
+  },
+  {
+   "name": "right eye",
+   "at": [
+    0.665,
+    0.66
+   ]
+  },
+  {
+   "name": "nose",
+   "at": [
+    0.465,
+    0.7
+   ]
+  }
+ ],
+ "medium/4m.jpg": [
+  {
+   "name": "body",
+   "at": [
+    0.5,
+    0.75
+   ]
+  },
+  {
+   "name": "hair",
+   "at": [
+    0.3,
+    0.25
+   ]
+  },
+  {
+   "name": "left pupil",
+   "at": [
+    0.28,
+    0.47
+   ]
+  },
+  {
+   "name": "left eye white",
+   "at": [
+    0.37,
+    0.48
+   ]
+  },
+  {
+   "name": "right pupil",
+   "at": [
+    0.59,
+    0.47
+   ]
+  },
+  {
+   "name": "right eye white",
+   "at": [
+    0.675,
+    0.49
+   ]
+  },
+  {
+   "name": "left cheek",
+   "at": [
+    0.275,
+    0.595
+   ]
+  },
+  {
+   "name": "right cheek",
+   "at": [
+    0.7,
+    0.595
+   ]
+  },
+  {
+   "name": "mouth",
+   "at": [
+    0.475,
+    0.625
+   ]
+  }
+ ],
+ "medium/5m.jpg": [
+  {
+   "name": "body",
+   "at": [
+    0.2,
+    0.45
+   ]
+  },
+  {
+   "name": "face",
+   "at": [
+    0.33,
+    0.5
+   ]
+  },
+  {
+   "name": "left cheek",
+   "at": [
+    0.28,
+    0.58
+   ]
+  },
+  {
+   "name": "right cheek",
+   "at": [
+    0.7,
+    0.64
+   ]
+  },
+  {
+   "name": "tongue",
+   "at": [
+    0.47,
+    0.64
+   ]
+  }
+ ],
+ "medium/6m.png": [
+  {
+   "name": "body",
+   "at": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "name": "left eye",
+   "at": [
+    0.43,
+    0.445
+   ]
+  },
+  {
+   "name": "right eye",
+   "at": [
+    0.565,
+    0.445
+   ]
+  },
+  {
+   "name": "left eye shine",
+   "at": [
+    0.43,
+    0.4
+   ]
+  },
+  {
+   "name": "left cheek",
+   "at": [
+    0.31,
+    0.465
+   ]
+  },
+  {
+   "name": "right cheek",
+   "at": [
+    0.67,
+    0.47
+   ]
+  },
+  {
+   "name": "left foot",
+   "at": [
+    0.25,
+    0.64
+   ]
+  },
+  {
+   "name": "right foot",
+   "at": [
+    0.75,
+    0.64
+   ]
+  }
+ ],
+ "hard/1h.jpg": [
+  {
+   "name": "hat",
+   "at": [
+    0.3,
+    0.45
+   ]
+  },
+  {
+   "name": "top fin",
+   "at": [
+    0.6,
+    0.2
+   ]
+  },
+  {
+   "name": "right fin",
+   "at": [
+    0.775,
+    0.445
+   ]
+  },
+  {
+   "name": "left eye white",
+   "at": [
+    0.37,
+    0.33
+   ]
+  },
+  {
+   "name": "right eye white",
+   "at": [
+    0.62,
+    0.32
+   ]
+  },
+  {
+   "name": "left pupil",
+   "at": [
+    0.427,
+    0.337
+   ]
+  },
+  {
+   "name": "right pupil",
+   "at": [
+    0.573,
+    0.337
+   ]
+  },
+  {
+   "name": "lip",
+   "at": [
+    0.62,
+    0.44
+   ]
+  },
+  {
+   "name": "nose",
+   "at": [
+    0.5,
+    0.49
+   ]
+  },
+  {
+   "name": "face",
+   "at": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "name": "left face eye",
+   "at": [
+    0.39,
+    0.53
+   ]
+  },
+  {
+   "name": "right face eye",
+   "at": [
+    0.63,
+    0.53
+   ]
+  },
+  {
+   "name": "left arm",
+   "at": [
+    0.24,
+    0.6
+   ]
+  },
+  {
+   "name": "belly",
+   "at": [
+    0.5,
+    0.77
+   ]
+  },
+  {
+   "name": "left foot",
+   "at": [
+    0.43,
+    0.82
+   ]
+  },
+  {
+   "name": "mouth",
+   "at": [
+    0.45,
+    0.67
+   ]
+  }
+ ],
+ "hard/2h.jpg": [
+  {
+   "name": "hood",
+   "at": [
+    0.26,
+    0.5
+   ]
+  },
+  {
+   "name": "face",
+   "at": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "name": "left eye",
+   "at": [
+    0.375,
+    0.465
+   ]
+  },
+  {
+   "name": "right eye",
+   "at": [
+    0.515,
+    0.5
+   ]
+  },
+  {
+   "name": "left cheek",
+   "at": [
+    0.3,
+    0.48
+   ]
+  },
+  {
+   "name": "right cheek",
+   "at": [
+    0.575,
+    0.555
+   ]
+  },
+  {
+   "name": "tongue",
+   "at": [
+    0.43,
+    0.55
+   ]
+  },
+  {
+   "name": "tail body",
+   "at": [
+    0.4,
+    0.8
+   ]
+  },
+  {
+   "name": "tail fin",
+   "at": [
+    0.72,
+    0.77
+   ]
+  }
+ ],
+ "hard/3h.jpg": [
+  {
+   "name": "hood",
+   "at": [
+    0.33,
+    0.38
+   ]
+  },
+  {
+   "name": "hood band",
+   "at": [
+    0.44,
+    0.48
+   ]
+  },
+  {
+   "name": "face",
+   "at": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "name": "left eye",
+   "at": [
+    0.43,
+    0.585
+   ]
+  },
+  {
+   "name": "right eye",
+   "at": [
+    0.585,
+    0.585
+   ]
+  },
+  {
+   "name": "left cheek",
+   "at": [
+    0.36,
+    0.63
+   ]
+  },
+  {
+   "name": "right cheek",
+   "at": [
+    0.65,
+    0.62
+   ]
+  },
+  {
+   "name": "scarf",
+   "at": [
+    0.45,
+    0.72
+   ]
+  },
+  {
+   "name": "legs",
+   "at": [
+    0.5,
+    0.8
+   ]
+  }
+ ],
+ "hard/4h.jpg": [
+  {
+   "name": "shark",
+   "at": [
+    0.3,
+    0.45
+   ]
+  },
+  {
+   "name": "snoopy face",
+   "at": [
+    0.72,
+    0.5
+   ]
+  },
+  {
+   "name": "nose",
+   "at": [
+    0.8,
+    0.465
+   ]
+  },
+  {
+   "name": "belly",
+   "at": [
+    0.69,
+    0.75
+   ]
+  },
+  {
+   "name": "jaw stripe",
+   "at": [
+    0.76,
+    0.25
+   ]
+  },
+  {
+   "name": "foot",
+   "at": [
+    0.6,
+    0.88
+   ]
+  },
+  {
+   "name": "shark eye",
+   "at": [
+    0.46,
+    0.305
+   ],
+   "optional": true
+  }
+ ],
+ "hard/5h.jpg": [
+  {
+   "name": "left pigtail",
+   "at": [
+    0.1,
+    0.75
+   ]
+  },
+  {
+   "name": "ahoge",
+   "at": [
+    0.52,
+    0.13
+   ]
+  },
+  {
+   "name": "face",
+   "at": [
+    0.5,
+    0.42
+   ]
+  },
+  {
+   "name": "mouth",
+   "at": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "name": "left eye",
+   "at": [
+    0.41,
+    0.403
+   ]
+  },
+  {
+   "name": "right eye",
+   "at": [
+    0.577,
+    0.403
+   ]
+  },
+  {
+   "name": "left headphone",
+   "at": [
+    0.17,
+    0.62
+   ]
+  },
+  {
+   "name": "left headphone stripe",
+   "at": [
+    0.25,
+    0.31
+   ]
+  },
+  {
+   "name": "right headphone stripe",
+   "at": [
+    0.79,
+    0.3
+   ]
+  },
+  {
+   "name": "left blush",
+   "at": [
+    0.36,
+    0.42
+   ],
+   "optional": true
+  },
+  {
+   "name": "right blush",
+   "at": [
+    0.62,
+    0.42
+   ],
+   "optional": true
+  },
+  {
+   "name": "left paw",
+   "at": [
+    0.36,
+    0.83
+   ]
+  },
+  {
+   "name": "right paw",
+   "at": [
+    0.62,
+    0.83
+   ]
+  }
+ ],
+ "hard/6h.jpg": [
+  {
+   "name": "strawberry",
+   "at": [
+    0.25,
+    0.5
+   ]
+  },
+  {
+   "name": "leaves",
+   "at": [
+    0.47,
+    0.15
+   ]
+  },
+  {
+   "name": "seed top",
+   "at": [
+    0.469,
+    0.276
+   ]
+  },
+  {
+   "name": "seed left",
+   "at": [
+    0.18,
+    0.44
+   ]
+  },
+  {
+   "name": "seed right",
+   "at": [
+    0.815,
+    0.44
+   ]
+  },
+  {
+   "name": "face",
+   "at": [
+    0.44,
+    0.36
+   ]
+  },
+  {
+   "name": "left eye",
+   "at": [
+    0.34,
+    0.385
+   ]
+  },
+  {
+   "name": "right eye",
+   "at": [
+    0.665,
+    0.385
+   ]
+  },
+  {
+   "name": "mouth",
+   "at": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "teeth",
+   "at": [
+    0.36,
+    0.47
+   ]
+  },
+  {
+   "name": "arm",
+   "at": [
+    0.17,
+    0.77
+   ]
+  }
+ ]
+}
