@@ -1,0 +1,207 @@
+{
+ "opts": {},
+ "results": [
+  {
+   "key": "easy/1e.jpg",
+   "pass": 5,
+   "req": 5,
+   "optPass": 1,
+   "opt": 1,
+   "meanDE": 9.4004649748155,
+   "pieces": 2,
+   "ms": 439,
+   "failed": []
+  },
+  {
+   "key": "easy/2e.jpg",
+   "pass": 1,
+   "req": 1,
+   "optPass": 0,
+   "opt": 0,
+   "meanDE": 1.994045182772018,
+   "pieces": 0,
+   "ms": 105,
+   "failed": []
+  },
+  {
+   "key": "easy/3e.jpg",
+   "pass": 2,
+   "req": 2,
+   "optPass": 0,
+   "opt": 0,
+   "meanDE": 0.7113193248048116,
+   "pieces": 1,
+   "ms": 376,
+   "failed": []
+  },
+  {
+   "key": "easy/4e.jpg",
+   "pass": 6,
+   "req": 6,
+   "optPass": 0,
+   "opt": 0,
+   "meanDE": 3.2973083101908607,
+   "pieces": 4,
+   "ms": 346,
+   "failed": []
+  },
+  {
+   "key": "easy/5e.jpg",
+   "pass": 2,
+   "req": 2,
+   "optPass": 2,
+   "opt": 2,
+   "meanDE": 8.119472946313605,
+   "pieces": 3,
+   "ms": 441,
+   "failed": []
+  },
+  {
+   "key": "easy/6e.jpg",
+   "pass": 3,
+   "req": 3,
+   "optPass": 0,
+   "opt": 0,
+   "meanDE": 11.57387281911269,
+   "pieces": 1,
+   "ms": 727,
+   "failed": []
+  },
+  {
+   "key": "medium/1m.jpg",
+   "pass": 12,
+   "req": 12,
+   "optPass": 0,
+   "opt": 0,
+   "meanDE": 18.860233795205698,
+   "pieces": 8,
+   "ms": 501,
+   "failed": []
+  },
+  {
+   "key": "medium/2m.jpg",
+   "pass": 7,
+   "req": 7,
+   "optPass": 0,
+   "opt": 0,
+   "meanDE": 13.487688921474895,
+   "pieces": 4,
+   "ms": 401,
+   "failed": []
+  },
+  {
+   "key": "medium/3m.jpg",
+   "pass": 7,
+   "req": 8,
+   "optPass": 0,
+   "opt": 0,
+   "meanDE": 15.824927978343283,
+   "pieces": 6,
+   "ms": 202,
+   "failed": [
+    "clover"
+   ]
+  },
+  {
+   "key": "medium/4m.jpg",
+   "pass": 9,
+   "req": 9,
+   "optPass": 0,
+   "opt": 0,
+   "meanDE": 14.250876517352099,
+   "pieces": 7,
+   "ms": 200,
+   "failed": []
+  },
+  {
+   "key": "medium/5m.jpg",
+   "pass": 4,
+   "req": 5,
+   "optPass": 0,
+   "opt": 0,
+   "meanDE": 9.973673878986938,
+   "pieces": 28,
+   "ms": 232,
+   "failed": [
+    "tongue"
+   ]
+  },
+  {
+   "key": "medium/6m.png",
+   "pass": 8,
+   "req": 8,
+   "optPass": 0,
+   "opt": 0,
+   "meanDE": 5.8344363458010315,
+   "pieces": 6,
+   "ms": 265,
+   "failed": []
+  },
+  {
+   "key": "hard/1h.jpg",
+   "pass": 16,
+   "req": 16,
+   "optPass": 0,
+   "opt": 0,
+   "meanDE": 22.08124401990107,
+   "pieces": 14,
+   "ms": 485,
+   "failed": []
+  },
+  {
+   "key": "hard/2h.jpg",
+   "pass": 9,
+   "req": 9,
+   "optPass": 0,
+   "opt": 0,
+   "meanDE": 19.714313283625984,
+   "pieces": 14,
+   "ms": 404,
+   "failed": []
+  },
+  {
+   "key": "hard/3h.jpg",
+   "pass": 9,
+   "req": 9,
+   "optPass": 0,
+   "opt": 0,
+   "meanDE": 18.333029124174157,
+   "pieces": 15,
+   "ms": 429,
+   "failed": []
+  },
+  {
+   "key": "hard/4h.jpg",
+   "pass": 6,
+   "req": 6,
+   "optPass": 1,
+   "opt": 1,
+   "meanDE": 14.501820405892277,
+   "pieces": 20,
+   "ms": 360,
+   "failed": []
+  },
+  {
+   "key": "hard/5h.jpg",
+   "pass": 11,
+   "req": 11,
+   "optPass": 2,
+   "opt": 2,
+   "meanDE": 20.956505808082035,
+   "pieces": 13,
+   "ms": 457,
+   "failed": []
+  },
+  {
+   "key": "hard/6h.jpg",
+   "pass": 11,
+   "req": 11,
+   "optPass": 0,
+   "opt": 0,
+   "meanDE": 3.7781921693983884,
+   "pieces": 23,
+   "ms": 292,
+   "failed": []
+  }
+ ]
+}
